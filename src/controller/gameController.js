@@ -32,7 +32,7 @@ export function initGame(ui) {
         metronome.start(currentBpm);
 
         ui.input.disabled = false;
-        ui.input.focus();
+        // ui.input.focus();
     };
 
     window.check = function (event) {
