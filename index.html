@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles/main.css">
+        <title>Guess the tempo</title>
+</head>
+  <body>
+  <div class="app">
+    <h1>Guess the tempo</h1>
+
+    <select id="level">
+      <option value="easy">easy</option>
+      <option value="medium">medium</option>
+      <option value="hard">hard</option>
+    </select>
+
+    <button onclick="toggleMetronome()">Start / Stop</button>
+
+    <form onsubmit="check(event)">
+      <input id="bpmInput" type="number" min="50" max="240" disabled placeholder="Введите BPM">
+      <button type="submit">Проверить</button>
+    </form>
+
+    <p id="result"></p>
+    <p id="tempo" class="tempo">?</p>
+    <p class="signature">
+        made by <a href="https://github.com/iveivs?tab=repositories" target="_blank">Svetoslav Bogdanov</a>
+   </p>
+  </div>
+  
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
