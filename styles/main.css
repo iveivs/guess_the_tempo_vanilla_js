@@ -30,9 +30,11 @@ body {
     color: #e2e8f0;
 
     display: flex;
+    padding: 12px;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
+    min-height: 100dvh;
 }
 
 .app {
@@ -182,7 +184,9 @@ form {
     h1 {
         font-size: 22px;
     }
-
+    body {
+    padding: 0;
+    }
     .app {
         padding: 18px;
     }
